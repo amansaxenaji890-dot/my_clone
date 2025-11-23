@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: black;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: red;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.header input {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+}
+
+.hero {
+  padding: 100px 40px;
+  background: url('https://wallpaperaccess.com/full/2703652.png');
+  background-size: cover;
+}
+
+.hero h1 {
+  font-size: 50px;
+  max-width: 400px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: red;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.movies-section {
+  padding: 20px 30px;
+}
+
+.movies-section h2 {
+  margin-bottom: 15px;
+}
+
+.movies {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.movie {
+  min-width: 180px;
+  cursor: pointer;
+}
+
+.movie img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.close {
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+}

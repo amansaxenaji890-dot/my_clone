@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">NETFLIX</div>
+    <input type="text" id="searchInput" placeholder="Search movies..." />
+  </header>
+
+  <section class="hero">
+    <h1>Unlimited Movies, Shows & More.</h1>
+    <button onclick="playRandom()">Play Random</button>
+  </section>
+
+  <section class="movies-section">
+    <h2>Trending Now</h2>
+    <div class="movies" id="movieList"></div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="movieModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
